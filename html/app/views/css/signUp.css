@@ -1,0 +1,75 @@
+
+main{
+    width:550px;
+    margin:auto;
+    align-items: center;
+    margin-top: 40px;
+    padding:10px 10px 10px 15px;
+    border-radius:15px;
+    background-color: white;
+    color:black;
+}
+
+.signUpForm {
+    margin:auto;
+    align-items: center;
+}
+
+.inputArea{
+    list-style-type: none;
+    margin: 0;
+    margin-left: 40px;
+    margin-right: 40px;
+    padding: 0;
+}
+
+.inputArea li{
+    display: inline-block;
+    margin-top:10px;
+}
+
+.sendArea{
+    list-style-type: none;
+    margin-top:20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    padding: 0;
+}
+
+.sendArea li{
+    text-align: right;
+}
+
+.sendArea .btnSignUp{
+    width: 100px;
+    height: 30px;
+}
+
+.inputLabel{
+    width:35%;
+}
+
+.inputLabel em{
+    font-style: normal;
+    font-weight: bold;
+    color: red;
+}
+
+.resultLabel{
+    font-weight: bold;
+    color: red;
+}
+
+.inputText input{
+    width:100px;
+}
+
+.tel{
+    width:50px !important;
+}
+
+.resultLabel{
+    font-size:13px;
+    font-weight: bold;;
+
+}

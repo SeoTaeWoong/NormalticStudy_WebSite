@@ -1,0 +1,115 @@
+
+main{
+    min-width:701px;
+    max-width: 80%;
+    height: 100vh;
+    text-align: center;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.rightBox{
+    max-width:30%;
+    margin-left :auto;
+    text-align: right;
+    padding-right:10px;
+}
+
+.rightBox #writeBtn{
+    background: rgb(70,70,70);
+    color: white;
+    
+}
+
+.boardList, .boardSearch, .boardPage{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top : 10px;
+    padding-bottom : 10px;
+}
+
+.boardList ul{
+    list-style-type: none;
+    margin:0;
+    padding : 0;
+}
+
+.boardBody li{
+    display:inline-block;
+    font-size: 14px;
+    background-color: rgb(40,40,40);
+    padding : 5px;
+    border-right : solid 1px orange;
+    text-align : center;
+}
+
+.boardBody .clickTitle:hover{
+    cursor: pointer;
+    color: orange;
+}
+
+.boardBody li:first-child{
+    border-left : solid 1px orange;
+}
+
+.boardHead li{
+    display:inline-block;
+    font-size: 14px;
+    background-color: rgb(30,30,30);
+    padding : 5px;
+    border-right : solid 1px orange;
+    text-align : center
+}
+
+.boardHead li:first-child{
+    border-left : solid 1px orange;
+}
+
+
+.boardList .number{
+    width: 9.5%;
+    min-width:71px;
+    
+}
+
+.boardList .title{
+    width: 40%;
+    min-width:259px;
+}
+
+.boardList .user{
+    width: 14.5%;
+    min-width:101px;
+}
+
+.boardList .date{
+    width: 14.5%;
+    min-width:101px;
+}
+
+.boardList .count{
+    width: 9.5%;
+    min-width:71px;
+}
+
+
+.boardPage ul{
+    list-style-type: none;
+    margin:0;
+    margin-top :20px;
+    padding : 0;
+}
+
+.boardPage li{
+    display:inline-block;
+    font-size: 18px;
+    text-align : center;
+    margin-left : 5px;
+    margin-right : 5px;
+}
+
+.boardPage .pages:hover{
+    cursor:pointer;
+    color:rgb(150,150,150);
+}

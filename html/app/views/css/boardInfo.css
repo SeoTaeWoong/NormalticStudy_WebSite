@@ -1,0 +1,47 @@
+
+main{
+    width:550px;
+    min-height:500px;
+    margin:auto;
+    align-items: center;
+    margin-top: 40px;
+    padding:10px 15px 10px 15px;
+    border-radius:15px;
+    background-color: white;
+    color:black;
+}
+
+#contents{
+    width: 100%;
+    height: 60vh;
+    margin: auto;
+    align-items: center;
+}
+
+#contents h5{
+    margin-bottom: 5px;;
+}
+
+.contents #title{
+    border-bottom: 1px solid orange;
+    margin-bottom: 20px;
+    padding-bottom:3px;
+}
+
+.contents #content{
+    width:calc(100% - 15px);
+    min-height:400px;
+    margin:0;
+    padding:5px;
+    border-bottom: 1px solid orange;
+}
+
+.contents #buttons{
+    text-align: right;
+    padding:5px;
+    border-bottom: 4px double orange;
+}
+
+
+.buttons .writeBtn{
+}

@@ -1,0 +1,43 @@
+
+main{
+    width:300px;
+    margin:auto;
+    align-items: center;
+    margin-top: 40px;
+    padding:10px 10px 30px 15px;
+    border-radius:15px;
+    background-color: white;
+    color:black;
+}
+
+.signInForm {
+    width:250px;
+    margin:auto;
+    align-items: center;
+    padding-bottom:20px;
+}
+
+.signInForm table{
+    margin-left: auto;
+    margin-right:auto;
+    padding-bottom:20px;
+    font-weight: bold;
+}
+
+.signInForm .btnSignIn{
+    width:40%;
+    height:30px;
+}
+
+.signInForm div{
+    width:100%;
+    text-align: center;
+}
+
+.help{
+    text-align: center;
+}
+
+.help a:hover{
+    font-weight: bold;
+}
